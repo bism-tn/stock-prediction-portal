@@ -1,43 +1,30 @@
 
 import React from 'react'
 import Button from './Button'
-
+import { Link } from 'react-router-dom'
 const Head = () => {
   return (
     <>
-<nav className="navbar navbar-expand-md navbar-light bg-light px-4">
-      <div className="container-fluid">
-        {/* Brand Name */}
-        <a className="navbar-brand fw-bold" href="#">
-          Stock Pred
-        </a>
+        <nav className='navbar container pt-3 pb-3 align-items-start'>
+            <Link className='navbar-brand text-light' to="/">Stock Prediction Portal</Link>
 
-        {/* Toggler Button (visible only on small screens) */}
-        <button
-          className="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNav"
-          aria-controls="navbarNav"
-          aria-expanded="false"
-          aria-label="Toggle navigation"
-        >
-          <span className="navbar-toggler-icon"></span>
-        </button>
-
-        {/* Collapsible Buttons Section */}
-        <div
-          className="collapse navbar-collapse justify-content-end"
-          id="navbarNav"
-        >
-          <div className="d-flex gap-2 mt-3 mt-md-0">
-           
-           <Button text='Login'class='btn-outline-info'/>
-           <Button text='Register' class='btn-info'/>
-          </div>
-        </div>
-      </div>
-    </nav>
+            <div>
+              
+                <>
+                <Button text='Dashboard' class="btn-info" url="/dashboard" />
+                &nbsp;
+                <button className='btn btn-danger' >Logout</button>
+                </>
+             
+                <>
+                <Button text='Login' class="btn-outline-info" url="/login" />
+                &nbsp;
+                <Button text='Register' class="btn-info" url="/register" />
+                </>
+             
+                
+            </div>
+        </nav>
 
     
     </>
