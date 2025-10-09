@@ -9,12 +9,14 @@ import  { BrowserRouter,Routes,Route} from "react-router-dom"
 import'./assets/css/style.css'
 import Register from './components/Register'
 import Signin from './components/Signin'
+import Authprovider from './Authprovider'
 
 function App() {
   
 
   return (
     <>
+    <Authprovider>
       <BrowserRouter>
       <Head/>
       <Routes>
@@ -25,6 +27,7 @@ function App() {
       </Routes>
        <Foot/>
       </BrowserRouter>
+      </Authprovider>
     
       
       
