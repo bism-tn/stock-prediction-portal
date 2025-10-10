@@ -10,6 +10,9 @@ import'./assets/css/style.css'
 import Register from './components/Register'
 import Signin from './components/Signin'
 import Authprovider from './Authprovider'
+import Dashboard from './components/dashboard/Dashboard'
+import PrivateRoute from './PrivateRoute'
+import PublicRoute from './PublicRoute'
 
 function App() {
   
@@ -21,9 +24,9 @@ function App() {
       <Head/>
       <Routes>
         <Route path='/' element={<Home/>}></Route>
-        <Route path='/register' element={<Register/>}></Route>
-        <Route path='/login' element={<Signin/>}></Route>
-
+        <Route path='/register' element={<PublicRoute><Register/></PublicRoute>}></Route>
+        <Route path='/login' element={<PublicRoute><Signin/></PublicRoute>}></Route>
+        <Route path='/dashboard' element={<PrivateRoute><Dashboard/></PrivateRoute>}></Route>
       </Routes>
        <Foot/>
       </BrowserRouter>

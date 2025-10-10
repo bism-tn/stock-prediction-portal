@@ -25,7 +25,7 @@ const Signin = () => {
         localStorage.setItem('refreshToken',response.data.refresh)
         console.log('Login Successfull')
         setIsLoggedIn(true)
-        navigate('/')
+        navigate('/dashboard')
     }
         catch(error)
         {
